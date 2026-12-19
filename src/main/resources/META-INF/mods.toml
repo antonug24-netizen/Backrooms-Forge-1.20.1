@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="backrooms"
+version="1.0.0"
+displayName="BACKROOMS: The Yellow Room"
+authors="Anton"
+description='''Step on the strange yellow patch and fall into the Backrooms. Explore the maze and survive its entities.'''
+
+[[dependencies.backrooms]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.backrooms]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
